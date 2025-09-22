@@ -1,0 +1,5 @@
+# Ignore ext4fuse directory
+ext4fuse/
+
+# ignore turnstile antenna repo
+turnstile-antenna-3D/

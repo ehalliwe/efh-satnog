@@ -3,3 +3,10 @@ ext4fuse/
 
 # ignore turnstile antenna repo
 turnstile-antenna-3D/
+
+# ignore liquid-dsp
+liquid-dsp/
+
+# ignore cubicsdr stuff
+CubicSDR
+CubicSDR-0.2.8-Darwin.dmg
